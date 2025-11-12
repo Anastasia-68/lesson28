@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Atelier Home — Cozy Decor</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Montserrat:wght@600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header class="topbar" role="banner">
+    <div class="topbar-inner">
+      <a class="brand" href="#">Atelier Home</a>
+      <nav class="nav" aria-label="Главная навигация">
+        <a class="nav-link" href="#candles" data-sub="candles">Свечи</a>
+        <a class="nav-link" href="#lamps" data-sub="lamps">Аромо лампы</a>
+        <a class="nav-link" href="#textiles" data-sub="textiles">Текстиль</a>
+        <a class="nav-link" href="#furniture" data-sub="furniture">Мебель</a>
+      </nav>
+      <div class="top-actions">
+        <button class="ctrl-btn small" id="search-btn" title="Поиск" aria-label="Поиск">🔍</button>
+        <button class="ctrl-btn small" id="cart-btn" title="Корзина" aria-label="Корзина">🛒</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="hero-left">
+          <h1 class="hero-title">Уютные решения для дома</h1>
+          <p class="hero-lead">Пастельные оттенки, натуральные материалы и аксессуары, которые создают атмосферу.</p>
+
+          <div class="hero-actions">
+            <a class="btn primary" href="#candles">Свечи</a>
+            <a class="btn ghost" href="#textiles">Текстиль</a>
+          </div>
+
+          <div class="hero-info">
+            <p><strong>Новое поступление:</strong> коллекция мягкого света и текстур.</p>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div id="carousel" class="carousel" aria-roledescription="carousel">
+            <div class="slide active">
+              <div class="slide-inner" style="background-image:url('assets/img/room-candles-1.jpg')" role="img"
+                aria-label="Уютный уголок с свечами"></div>
+              <div class="slide-overlay">
+                <h2>Уютный уголок</h2>
+                <p>Пастельные тона и мягкий свет.</p>
+              </div>
+            </div>
+
+            <div class="slide">
+              <div class="slide-inner" style="background-image:url('assets/img/room-cozy-2.jpg')" role="img"
+                aria-label="Аромо лампа в спальне"></div>
+              <div class="slide-overlay">
+                <h2>Аромо лампа</h2>
+                <p>Натуральные материалы и тёплые акценты.</p>
+              </div>
+            </div>
+
+            <div class="slide">
+              <div class="slide-inner" style="background-image:url('assets/img/candles-jar-3.jpg')" role="img"
+                aria-label="Текстиль и свечи"></div>
+              <div class="slide-overlay">
+                <h2>Текстиль и свечи</h2>
+                <p>Мягкие текстуры и уютные комбинации.</p>
+              </div>
+            </div>
+            <div class="slide">
+              <div class="slide-inner" style="background-image:url('assets/img/candles-4.jpg')" role="img"
+                aria-label="Аромо лампа в спальне"></div>
+              <div class="slide-overlay">
+                <h2>Аромо лампа</h2>
+                <p>Натуральные материалы и тёплые акценты.</p>
+              </div>
+            </div>
+          </div>
+
+          <div id="carousel-controls" class="carousel-controls" aria-hidden="true"></div>
+          <div id="carousel-indicators" class="carousel-indicators" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+<script type="module" src="js/main.js"></script>
+
+</body>
+</html>
